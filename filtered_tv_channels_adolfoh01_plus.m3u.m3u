@@ -1,0 +1,981 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="PPV 1 - (e)(1080) " tvg-logo="https://i.postimg.cc/D43vFj76/PPV1.png" group-title="EVENTOS PPV",PPV 1 - (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/189004
+#EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-name="PPV 2 - (720)" tvg-logo="https://i.postimg.cc/D43vFj76/PPV1.png" group-title="EVENTOS PPV",PPV 2 - (720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/178775
+#EXTINF:-1 tvg-id="" tvg-name="PPV 3 - (e)(1080)" tvg-logo="https://i.postimg.cc/D43vFj76/PPV1.png" group-title="EVENTOS PPV",PPV 3 - (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/178776
+#EXTINF:-1 tvg-id="" tvg-name="PPV 4 - WWE Wrestlemania (e)(1080)" tvg-logo="https://i.postimg.cc/D43vFj76/PPV1.png" group-title="EVENTOS PPV",PPV 4 - WWE Wrestlemania (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/178777
+#EXTINF:-1 tvg-id="ESPN.co" tvg-name="DEPORTES - Espn 1 COL (PM)(1080)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 COL (PM)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9516
+#EXTINF:-1 tvg-id="ESPN.co" tvg-name="DEPORTES - Espn 1 COL (e)(720)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 COL (e)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9517
+#EXTINF:-1 tvg-id="ESPN.2.co" tvg-name="DEPORTES - Espn 1 ARG (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 ARG (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9521
+#EXTINF:-1 tvg-id="Canal.ESPN.2.(Colombia).sv" tvg-name="DEPORTES - Espn 1 ARG (i)(720)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 ARG (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9520
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 1 ARG (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 ARG (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9522
+#EXTINF:-1 tvg-id="Canal.ESPN.(Chile).cl" tvg-name="DEPORTES - Espn 1 CHI (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 CHI (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/99538
+#EXTINF:-1 tvg-id="Canal.ESPN.(Chile).cl" tvg-name="DEPORTES - Espn 1 CHI (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 CHI (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/99539
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 1 CHI (e)(720)" tvg-logo="https://i.ibb.co/fs3t738/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 CHI (e)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179479
+#EXTINF:-1 tvg-id="ESPN.MX.mx" tvg-name="DEPORTES - Espn 1 MEX (i)(1080)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 MEX (i)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9525
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Espn 1 MEX (L)(720)" tvg-logo="https://1.bp.blogspot.com/-_-38APt-8pM/Xay_Z5zsLcI/AAAAAAAAAkU/PF6BQcFPL5YtdLFw8kn4prIX6q2UbXF_gCLcBGAsYHQ/s200/5.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 1 MEX (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9523
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 2 ARG (PM)(1080)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 ARG (PM)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9527
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 2 ARG (e)(720)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 ARG (e)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9526
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 2 ARG (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 ARG (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9528
+#EXTINF:-1 tvg-id="ESPN.2.co" tvg-name="DEPORTES - Espn 2 COL (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 COL (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9529
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 2 COL (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 COL (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179486
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Espn 2 MEX (L)(720)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 MEX (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9530
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Espn 2 MEX (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 MEX (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9531
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 2 SUR (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-_XxscAqVFhA/Xay_aGq3DuI/AAAAAAAAAkY/ga-t6_3827QQFqSnExfABTNBtMbpvJEYgCLcBGAsYHQ/s200/6.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 2 SUR (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179489
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn  3 ARG (Z)(1080)" tvg-logo="https://i.ibb.co/SX0ztNpY/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn  3 ARG (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179492
+#EXTINF:-1 tvg-id="ESPN.3.HDTV.South.(Latin.America).(ESPN3HD).ar" tvg-name="DEPORTES - Espn 3 ARG (L)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 ARG (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9533
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 3 ARG (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 ARG (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9534
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 3 CH (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 CH (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179495
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn 3 COL (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 COL (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9532
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 3 COL (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 COL (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179493
+#EXTINF:-1 tvg-id="ESPN.MX.mx" tvg-name="DEPORTES - Espn 3 MEX (M)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 MEX (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9536
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 3 Sur (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-A1Uifycds-8/Xay_aTIse4I/AAAAAAAAAkc/CXqeatJad3EK19gehIfywsrzuaR17--pgCLcBGAsYHQ/s200/7.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 3 Sur (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179498
+#EXTINF:-1 tvg-id="Canal.ESPN.4.(Sur).sv" tvg-name="DEPORTES - Espn 4 (TV)(720)" tvg-logo="https://i.postimg.cc/FF6fT894/Espn4.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 4 (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9538
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 4 COL (Z)(720)" tvg-logo="https://i.ibb.co/rKqN1tms/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 4 COL (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179509
+#EXTINF:-1 tvg-id="ESPN.Extra.Centroamérica.HDTV.(ESPNXTRA).mx" tvg-name="DEPORTES - Espn 4 MEX (M)(1080)" tvg-logo="https://i.postimg.cc/FF6fT894/Espn4.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 4 MEX (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9537
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 4 MX (Z)(720)" tvg-logo="https://i.ibb.co/bgRKgH31/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 4 MX (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179502
+#EXTINF:-1 tvg-id="ESPN.5.co" tvg-name="DEPORTES - Espn 5 (M)(1080)" tvg-logo="https://i.postimg.cc/CKNknVHr/Proyecto-X-21.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 5 (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9539
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 5 (Z)(720)" tvg-logo="https://i.ibb.co/fs3t738/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 5 (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179513
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 5 AR (Z)(720)" tvg-logo="https://i.ibb.co/N2rw1H27/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 5 AR (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179517
+#EXTINF:-1 tvg-id="Canal.ESPN.6.(Centroamérica.y.República.Dominicana).sv" tvg-name="DEPORTES - Espn 6 (M)(720)" tvg-logo="https://i.ibb.co/vv1FJdNV/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 6 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179518
+#EXTINF:-1 tvg-id="ESPN.7.HD.co" tvg-name="DEPORTES - Espn 7 (M)(720)" tvg-logo="https://i.postimg.cc/6pCdwZ7X/Proyecto-X-20.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 7 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9543
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - ESPN 7 (Z)(720)" tvg-logo="https://i.postimg.cc/6pCdwZ7X/Proyecto-X-20.png" group-title="CANALES-DEPORTES",DEPORTES - ESPN 7 (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9574
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn 7 CH (Z)(720)" tvg-logo="https://i.ibb.co/gZF3ttc2/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn 7 CH (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179519
+#EXTINF:-1 tvg-id="CW.Plus.Mountain.us" tvg-name="DEPORTES - Espn Deportes (MEX) (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-vSV4gemywH8/Xay_akC3pjI/AAAAAAAAAkk/QhiScGYRuK0gmoHsOkqUAy5v1AijHvCwgCLcBGAsYHQ/s200/9.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Deportes (MEX) (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9544
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn Deportes (Z)(720)" tvg-logo="https://i.ibb.co/gFtY6Tnm/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Deportes (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179504
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Espn Extra ARG (L)(1080)" tvg-logo="https://1.bp.blogspot.com/-W6E6ZYNxtIg/Xay_ajYDpiI/AAAAAAAAAkg/49gGaM98NZ0m67_qvZeiy1kWIsGAhH0xACLcBGAsYHQ/s200/8.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Extra ARG (L)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9545
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Espn Extra MEX (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-W6E6ZYNxtIg/Xay_ajYDpiI/AAAAAAAAAkg/49gGaM98NZ0m67_qvZeiy1kWIsGAhH0xACLcBGAsYHQ/s200/8.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Extra MEX (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9547
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn News (Z)(1080)" tvg-logo="https://i.ibb.co/fs3t738/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn News (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179490
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - ESPN Premium ARG (L)(SD)" tvg-logo="https://lh3.googleusercontent.com/-jOfICTahjos/YoBRF4ftRiI/AAAAAAAADns/sO-bk2urxu0N3pCgD0ADRNC-D40slmGCgCNcBGAsYHQ/w200-h200/1652576530328166-0.png" group-title="CANALES-DEPORTES",DEPORTES - ESPN Premium ARG (L)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9549
+#EXTINF:-1 tvg-id="ESPN.Extra.Latin.America.HDTV.(Feed.A).(ESPNXTRA).ar" tvg-name="DEPORTES - Espn Premium ARG (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-W6E6ZYNxtIg/Xay_ajYDpiI/AAAAAAAAAkg/49gGaM98NZ0m67_qvZeiy1kWIsGAhH0xACLcBGAsYHQ/s200/8.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Premium ARG (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9546
+#EXTINF:-1 tvg-id="ESPN.PREMIUM.ar" tvg-name="DEPORTES - ESPN Premium ARG (TV)(1080)" tvg-logo="https://lh3.googleusercontent.com/-jOfICTahjos/YoBRF4ftRiI/AAAAAAAADns/sO-bk2urxu0N3pCgD0ADRNC-D40slmGCgCNcBGAsYHQ/w200-h200/1652576530328166-0.png" group-title="CANALES-DEPORTES",DEPORTES - ESPN Premium ARG (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9550
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn Premium ARG (Z)(720)" tvg-logo="https://i.ibb.co/3LTR6JL/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn Premium ARG (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179511
+#EXTINF:-1 tvg-id="Canal.ESPN.Premium.(Chile).sv" tvg-name="DEPORTES - ESPN Premium CL (Z)(720)" tvg-logo="https://lh3.googleusercontent.com/-jOfICTahjos/YoBRF4ftRiI/AAAAAAAADns/sO-bk2urxu0N3pCgD0ADRNC-D40slmGCgCNcBGAsYHQ/w200-h200/1652576530328166-0.png" group-title="CANALES-DEPORTES",DEPORTES - ESPN Premium CL (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/115016
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Espn U (Z)(720)" tvg-logo="https://i.ibb.co/rKhQWz0L/image.png" group-title="CANALES-DEPORTES",DEPORTES - Espn U (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179512
+#EXTINF:-1 tvg-id="Fox.Deportes.en.Español.HDTV.(U.S.).(FXDEHD).us" tvg-name="DEPORTES - Fox Deportes (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-ZrLBW7y8kKE/Xay_YpKJ9bI/AAAAAAAAAkA/-UNQCYuie0glvhjIFsMXPDS6qVX5QlsCwCLcBGAsYHQ/s200/16.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Deportes (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9571
+#EXTINF:-1 tvg-id="CW.Plus.Mountain.us" tvg-name="DEPORTES - Fox Deportes (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-ZrLBW7y8kKE/Xay_YpKJ9bI/AAAAAAAAAkA/-UNQCYuie0glvhjIFsMXPDS6qVX5QlsCwCLcBGAsYHQ/s200/16.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Deportes (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9572
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Deportes (Z)(720)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Fox_Sports_Argentina_2023.svg/1200px-Fox_Sports_Argentina_2023.svg.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Deportes (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179527
+#EXTINF:-1 tvg-id="Fox.Sports.Argentina.(Cono.Sur).(FOXSP).ar" tvg-name="DEPORTES - Fox Sports 1 ARG (L)(720)" tvg-logo="https://1.bp.blogspot.com/-ANvUBZdXt0M/Xay_WItSP3I/AAAAAAAAAjs/00yDNyTvcs846cmFIVHEOrwLYd6UPJehgCLcBGAsYHQ/s200/1.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 ARG (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9575
+#EXTINF:-1 tvg-id="Fox.Sports.Argentina.(Cono.Sur).(FOXSP).ar" tvg-name="DEPORTES - Fox Sports 1 ARG (M)(720)" tvg-logo="https://1.bp.blogspot.com/-ANvUBZdXt0M/Xay_WItSP3I/AAAAAAAAAjs/00yDNyTvcs846cmFIVHEOrwLYd6UPJehgCLcBGAsYHQ/s200/1.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 ARG (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9576
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 1 CH (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/1/10/Logo_Fox_Sports_Chile.png/revision/latest?cb=20150224214037&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 CH (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179535
+#EXTINF:-1 tvg-id="FOX.Sports.2.HD(FSP2HD).co" tvg-name="DEPORTES - Fox Sports 1 COL (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-HGq7a6Cg1qA/XajpshDNjUI/AAAAAAAAASQ/jP319jFgSyI-F1U-VFhe0ooc7RY_Mkn2ACLcBGAsYHQ/s200/10.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 COL (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9577
+#EXTINF:-1 tvg-id="FOX.SPORTS.HD.(FoxSportsHD).pe" tvg-name="DEPORTES - Fox Sports 1 LAT (Z)(1080)" tvg-logo="https://1.bp.blogspot.com/-ANvUBZdXt0M/Xay_WItSP3I/AAAAAAAAAjs/00yDNyTvcs846cmFIVHEOrwLYd6UPJehgCLcBGAsYHQ/s200/1.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 LAT (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9578
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 1 LAT (Z)(720)" tvg-logo="https://s3.us-east-1.amazonaws.com/forofms.na/monthly_2023_02/large.1336428652_FOXSportsARG(2023-).png.6d03e77ebf8b83b3d2abfe501322ccb2.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 LAT (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179523
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Fox Sports 1 MEX (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-ANvUBZdXt0M/Xay_WItSP3I/AAAAAAAAAjs/00yDNyTvcs846cmFIVHEOrwLYd6UPJehgCLcBGAsYHQ/s200/1.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 1 MEX (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9579
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 2 (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179531
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 2 AR (Z)(1080)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 AR (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179524
+#EXTINF:-1 tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="DEPORTES - Fox Sports 2 ARG (i)(1080)" tvg-logo="https://1.bp.blogspot.com/-F55EXTlQLLM/Xay_ZKpzh-I/AAAAAAAAAkI/aj1P5U_FLxUX17xtYY5q-J8ujgfiaG1ZACLcBGAsYHQ/s200/2.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 ARG (i)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9582
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - Fox Sports 2 ARG (L)(SD)" tvg-logo="https://1.bp.blogspot.com/-F55EXTlQLLM/Xay_ZKpzh-I/AAAAAAAAAkI/aj1P5U_FLxUX17xtYY5q-J8ujgfiaG1ZACLcBGAsYHQ/s200/2.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 ARG (L)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9581
+#EXTINF:-1 tvg-id="FOX.Sports.2.HD(FSP2HD).co" tvg-name="DEPORTES - Fox Sports 2 COL (TV)(1080)" tvg-logo="http://tv.proyectox.vip:8080/images/c81e728d9d4c2f636f067f89cc14862c.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 COL (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9583
+#EXTINF:-1 tvg-id="FOX.Sports.2.HD(FSP2HD).co" tvg-name="DEPORTES - Fox Sports 2 LAT (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-AJ5Rf2Jtldk/Xajps0BEM3I/AAAAAAAAASY/QhwqT65Cbtcfnva5b_ZG03mAgWevuOQ3wCLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 LAT (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9580
+#EXTINF:-1 tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="DEPORTES - Fox Sports 2 LAT (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 LAT (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179522
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 2 LAT (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 LAT (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179528
+#EXTINF:-1 tvg-id="Fox.Sports.2.HDTV.(Cono.Norte).(FOXSP2HD).mx" tvg-name="DEPORTES - Fox Sports 2 MEX (L)(1080)" tvg-logo="http://tv.proyectox.vip:8080/images/c81e728d9d4c2f636f067f89cc14862c.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 MEX (L)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9584
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Fox Sports 2 MEX (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-F55EXTlQLLM/Xay_ZKpzh-I/AAAAAAAAAkI/aj1P5U_FLxUX17xtYY5q-J8ujgfiaG1ZACLcBGAsYHQ/s200/2.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 MEX (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9585
+#EXTINF:-1 tvg-id="Canal.Fox.Sports.2.(Cono.Norte).sv" tvg-name="DEPORTES - Fox Sports 2 MX (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-AJ5Rf2Jtldk/Xajps0BEM3I/AAAAAAAAASY/QhwqT65Cbtcfnva5b_ZG03mAgWevuOQ3wCLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 MX (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9586
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 2 MX (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 MX (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179529
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 2 Sur (Z)(720)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9a/FOX_Sports_2_Argentina_%282023%29.png/revision/latest/scale-to-width-down/250?cb=20230207140157&path-prefix=es" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 2 Sur (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179532
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports 3 (Z)(1080)" tvg-logo="https://s3.us-east-1.amazonaws.com/forofms.na/monthly_2023_02/large.551251533_FOXSports3ARG(2023-).png.9facfaf5bfc0dd66a8d9535ea8d7cb05.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179520
+#EXTINF:-1 tvg-id="FOX.Sports.3.HD(FXS3HD).co" tvg-name="DEPORTES - Fox Sports 3 ARG (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-gZ-fKImbBrA/Xay_ZVexiDI/AAAAAAAAAkM/w2BvDpBX7kIdCeB5j8aK8maKVbORE6e8QCLcBGAsYHQ/s200/3.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 ARG (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9589
+#EXTINF:-1 tvg-id="FOX.Sports.3.HD(FXS3HD).co" tvg-name="DEPORTES - Fox Sports 3 COL (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-gZ-fKImbBrA/Xay_ZVexiDI/AAAAAAAAAkM/w2BvDpBX7kIdCeB5j8aK8maKVbORE6e8QCLcBGAsYHQ/s200/3.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 COL (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9590
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Fox Sports 3 MEX (M)(SD)" tvg-logo="https://1.bp.blogspot.com/-gZ-fKImbBrA/Xay_ZVexiDI/AAAAAAAAAkM/w2BvDpBX7kIdCeB5j8aK8maKVbORE6e8QCLcBGAsYHQ/s200/3.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 MEX (M)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9591
+#EXTINF:-1 tvg-id="Canal.Fox.Sports.3.(Cono.Norte).sv" tvg-name="DEPORTES - Fox Sports 3 MX (Z)(1080)" tvg-logo="https://1.bp.blogspot.com/-gZ-fKImbBrA/Xay_ZVexiDI/AAAAAAAAAkM/w2BvDpBX7kIdCeB5j8aK8maKVbORE6e8QCLcBGAsYHQ/s200/3.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 MX (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9592
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Fox Sports 3 MX (Z)(1080)" tvg-logo="https://s3.us-east-1.amazonaws.com/forofms.na/monthly_2023_02/large.551251533_FOXSports3ARG(2023-).png.9facfaf5bfc0dd66a8d9535ea8d7cb05.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports 3 MX (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179525
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports Premium (Z)(1080)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Fox_Sports_Premium_Argentina_2019.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports Premium (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179530
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Fox Sports Premium (Z)(720)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/Fox_Sports_Premium_Argentina_2019.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports Premium (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179534
+#EXTINF:-1 tvg-id="Canal.Azteca.Uno.mx" tvg-name="DEPORTES - Fox Sports Premium MX (i)(720)" tvg-logo="https://i.postimg.cc/SsSNFqg1/Proyectox-fox-premium.png" group-title="CANALES-DEPORTES",DEPORTES - Fox Sports Premium MX (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9593
+#EXTINF:-1 tvg-id="Tu.Deportes.Network.(TUDN).U.S..HDTV.(TUDNHD).us" tvg-name="DEPORTES - TUDN - MEX (M)(720)" tvg-logo="https://1.bp.blogspot.com/-7Q-tZrmqxEc/Xay_WNz8u5I/AAAAAAAAAjk/mpUDmIAQx9wXEXmTEN31PP7q70qTtzTnACLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - TUDN - MEX (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9603
+#EXTINF:-1 tvg-id="Canal.TUDN.(México).mx" tvg-name="DEPORTES - TUDN - MEX (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-7Q-tZrmqxEc/Xay_WNz8u5I/AAAAAAAAAjk/mpUDmIAQx9wXEXmTEN31PP7q70qTtzTnACLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - TUDN - MEX (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9604
+#EXTINF:-1 tvg-id="TUDN.us" tvg-name="DEPORTES - TUDN - USA (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-7Q-tZrmqxEc/Xay_WNz8u5I/AAAAAAAAAjk/mpUDmIAQx9wXEXmTEN31PP7q70qTtzTnACLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - TUDN - USA (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9605
+#EXTINF:-1 tvg-id="TUDN.us" tvg-name="DEPORTES - TUDN - USA (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-7Q-tZrmqxEc/Xay_WNz8u5I/AAAAAAAAAjk/mpUDmIAQx9wXEXmTEN31PP7q70qTtzTnACLcBGAsYHQ/s200/11.png" group-title="CANALES-DEPORTES",DEPORTES - TUDN - USA (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9606
+#EXTINF:-1 tvg-id="CW.Plus.Mountain.us" tvg-name="DEPORTES - beIN Sport USA (M)(720)" tvg-logo="https://1.bp.blogspot.com/-bwERD1EYUso/XjHTaAko5tI/AAAAAAAAA-M/MpTKAtCF0rUt9cvpn-Chpk3PKth9aEWJwCLcBGAsYHQ/s200/33.png" group-title="CANALES-DEPORTES",DEPORTES - beIN Sport USA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9551
+#EXTINF:-1 tvg-id="beIN.Sports.HDTV.(Spanish).(beINHD).us" tvg-name="DEPORTES - beIN Sports Xtra Ñ (TV)(720)" tvg-logo="https://lh3.googleusercontent.com/-ZKORTNZ8Szo/Ydx2UQH0MaI/AAAAAAAACfI/KuHHd0WsnfInxBXCju3l_xrCzRyVBQASwCNcBGAsYHQ/w200-h200/1641838155930717-1.png" group-title="CANALES-DEPORTES",DEPORTES - beIN Sports Xtra Ñ (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9552
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Claro Sports 2 (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-fscNkID2Ypo/XazGNHsWN-I/AAAAAAAAAlg/Ypqsm7nevxMjK0ArqE0roclpCZDt5kwCQCLcBGAsYHQ/s200/21.png" group-title="CANALES-DEPORTES",DEPORTES - Claro Sports 2 (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9556
+#EXTINF:-1 tvg-id="DSPORTS.+.HD.dtvsp" tvg-name="DEPORTES - Directv Sports + (L)(720)" tvg-logo="https://lh3.googleusercontent.com/-dxZyXXWvJDs/Yqp2MbCoR6I/AAAAAAAADpo/seuq6KMCveEvoqmHXCpW5Z9W3fS7qtHyQCNcBGAsYHQ/w200-h200/1655338543433516-0.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports + (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9557
+#EXTINF:-1 tvg-id="DSPORTS.+.HD.dtvsp" tvg-name="DEPORTES - Directv Sports + (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-WZoevRCibrQ/XazFPI2G7nI/AAAAAAAAAlQ/Tm2GHOyjZuIjYxYN8ynbjF34iTCRQZzSQCLcBGAsYHQ/s200/18.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports + (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9558
+#EXTINF:-1 tvg-id="DSPORTS.+.HD.dtvsp" tvg-name="DEPORTES - Directv Sports + (TV)(720)" tvg-logo="https://lh3.googleusercontent.com/-dxZyXXWvJDs/Yqp2MbCoR6I/AAAAAAAADpo/seuq6KMCveEvoqmHXCpW5Z9W3fS7qtHyQCNcBGAsYHQ/w200-h200/1655338543433516-0.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports + (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9559
+#EXTINF:-1 tvg-id="DSPORTS.(ARG).dtvsp" tvg-name="DEPORTES - Directv Sports 1 (ARG) (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-CE1czydcuuw/XazFPWYBLvI/AAAAAAAAAlY/R5o8SlM2tGo-vOu_SzNXEIZsiTY4zrPpACLcBGAsYHQ/s200/19.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 1 (ARG) (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9560
+#EXTINF:-1 tvg-id="Canal.Discovery.Kids.(Chile).cl" tvg-name="DEPORTES - Directv Sports 1 CHI (e)(1080)" tvg-logo="https://1.bp.blogspot.com/-CE1czydcuuw/XazFPWYBLvI/AAAAAAAAAlY/R5o8SlM2tGo-vOu_SzNXEIZsiTY4zrPpACLcBGAsYHQ/s200/19.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 1 CHI (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9561
+#EXTINF:-1 tvg-id="DSPORTS.(COL).(DTSC).co" tvg-name="DEPORTES - Directv Sports 1 ECU (e)(1080)" tvg-logo="https://i.postimg.cc/1RGWB30z/Dsports.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 1 ECU (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9562
+#EXTINF:-1 tvg-id="DSPORTS.(COL).(DTSC).co" tvg-name="DEPORTES - Directv Sports 1 ECU (e)(720)" tvg-logo="https://i.postimg.cc/1RGWB30z/Dsports.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 1 ECU (e)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9563
+#EXTINF:-1 tvg-id="DSPORTS.2.HD.dtvsp" tvg-name="DEPORTES - Directv Sports 2 (e)(1080)" tvg-logo="https://lh3.googleusercontent.com/-_9mzNNdXzjQ/Yqp2LxWG4FI/AAAAAAAADpk/1Tyz1yla_eUKENravElP8qX4Pmnym0y5gCNcBGAsYHQ/w200-h200/1655338541459072-1.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 2 (e)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9564
+#EXTINF:-1 tvg-id="DSPORTS.2.(DTS2).co" tvg-name="DEPORTES - Directv Sports 2 (e)(720)" tvg-logo="https://lh3.googleusercontent.com/-_9mzNNdXzjQ/Yqp2LxWG4FI/AAAAAAAADpk/1Tyz1yla_eUKENravElP8qX4Pmnym0y5gCNcBGAsYHQ/w200-h200/1655338541459072-1.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 2 (e)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9565
+#EXTINF:-1 tvg-id="DSPORTS.2.HD.dtvsp" tvg-name="DEPORTES - Directv Sports 2 ARG (L)(720)" tvg-logo="https://lh3.googleusercontent.com/-_9mzNNdXzjQ/Yqp2LxWG4FI/AAAAAAAADpk/1Tyz1yla_eUKENravElP8qX4Pmnym0y5gCNcBGAsYHQ/w200-h200/1655338541459072-1.png" group-title="CANALES-DEPORTES",DEPORTES - Directv Sports 2 ARG (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9566
+#EXTINF:-1 tvg-id="The.Fight.Network.(United.States).(TFN).us" tvg-name="DEPORTES - Fight BOX  (TV)(1080)" tvg-logo="https://1.bp.blogspot.com/-trZC8_-fPrc/X2kBptXt-QI/AAAAAAAABZY/ebjwHb5BxW4LLF_iJltMKJ-mVQHv4gqbgCLcBGAsYHQ/w200-h200/Fight%2Bbox.png" group-title="CANALES-DEPORTES",DEPORTES - Fight BOX  (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9570
+#EXTINF:-1 tvg-id="GOL.TV.uy" tvg-name="DEPORTES - Gol TV ES (M)(720)" tvg-logo="https://1.bp.blogspot.com/-tAUwJtdvbyo/XzSE6JkSizI/AAAAAAAAA6Q/_piNFBzgsDIwr6cAbeqS3cteFcgInfjvACLcBGAsYHQ/w200-h200/128%2BGOL%2BTV.png" group-title="CANALES-DEPORTES",DEPORTES - Gol TV ES (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9594
+#EXTINF:-1 tvg-id="IndiePlex.HDTV.(INDIEHD).us" tvg-name="DEPORTES - Golf Latin America (M)(SD)" tvg-logo="https://1.bp.blogspot.com/-bnHcR36sEwk/XmzurT8VcYI/AAAAAAAABac/WuIdPohEzLU9o2C4V0_UB2_CpO72CjfQACLcBGAsYHQ/s200/35.png" group-title="CANALES-DEPORTES",DEPORTES - Golf Latin America (M)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9596
+#EXTINF:-1 tvg-id="CW.Plus.Mountain.us" tvg-name="DEPORTES - Golf Latin MEX (M)(1080)" tvg-logo="https://1.bp.blogspot.com/-bnHcR36sEwk/XmzurT8VcYI/AAAAAAAABac/WuIdPohEzLU9o2C4V0_UB2_CpO72CjfQACLcBGAsYHQ/s200/35.png" group-title="CANALES-DEPORTES",DEPORTES - Golf Latin MEX (M)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9597
+#EXTINF:-1 tvg-id="NBA.TV.HDTV.(NBA.HD).us" tvg-name="DEPORTES - NBA U (M)(720)" tvg-logo="https://1.bp.blogspot.com/-ri_Nr0yAHbc/XhA3NrtQMlI/AAAAAAAAA7g/POn3E9DM87w21_EvZWEi5D-YQCNLepdiACLcBGAsYHQ/s200/29.png" group-title="CANALES-DEPORTES",DEPORTES - NBA U (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9598
+#EXTINF:-1 tvg-id="Real.Madrid.TV.es" tvg-name="DEPORTES - Real Madrid TV (i)(720)" tvg-logo="" group-title="CANALES-DEPORTES",DEPORTES - Real Madrid TV (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/165482
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Sky sports (TV)(720)" tvg-logo="https://lh3.googleusercontent.com/-x_CIVSy5Fzg/YkytpLNmlVI/AAAAAAAADek/5sv89DCrHMofx0iph8leofRZIbMQZHyEACNcBGAsYHQ/w200-h200/1649192355948000-0.png" group-title="CANALES-DEPORTES",DEPORTES - Sky sports (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9599
+#EXTINF:-1 tvg-id="beIN.SPORTS.CONNECT.LaLiga.(BEIN3-I).us" tvg-name="DEPORTES - SKY Sports La liga (TV)(720)" tvg-logo="https://i.postimg.cc/HxqZ8WFB/Sky-sports-proyectox.png" group-title="CANALES-DEPORTES",DEPORTES - SKY Sports La liga (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9601
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - SKY Sports LaLiga (Z)(720)" tvg-logo="https://i.postimg.cc/HLzWrYdb/Proyectox-sky-sports.png" group-title="CANALES-DEPORTES",DEPORTES - SKY Sports LaLiga (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/164158
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - SKY Sports Premier League (Z)(720)" tvg-logo="" group-title="CANALES-DEPORTES",DEPORTES - SKY Sports Premier League (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/164159
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - Telemundo Deportes (Z)(1080)" tvg-logo="https://www.brandemia.org/wp-content/uploads/2013/02/logo_telemundo_principal.jpg" group-title="CANALES-DEPORTES",DEPORTES - Telemundo Deportes (Z)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179536
+#EXTINF:-1 tvg-id="Tennis.Channel.HDTV.(TNNSHD).us" tvg-name="DEPORTES - Tennis Channel (L)(720)" tvg-logo="https://1.bp.blogspot.com/-UHbphuMzTLI/Xjb-ajdIv1I/AAAAAAAABA0/W2Dhehq7thsNNu92yKs9orPOD9LLYaddACLcBGAsYHQ/s200/34.png" group-title="CANALES-DEPORTES",DEPORTES - Tennis Channel (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9602
+#EXTINF:-1 tvg-id="Canal.TVC.Deportes.mx" tvg-name="DEPORTES - TVC Deportes (L)(1080)" tvg-logo="https://1.bp.blogspot.com/-fpt6Sm7APZ4/Xay_XGDKQ5I/AAAAAAAAAjw/--9czPX3msMJpPDjQcQx7FqDjyNMyPJfQCLcBGAsYHQ/s200/12.png" group-title="CANALES-DEPORTES",DEPORTES - TVC Deportes (L)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9607
+#EXTINF:-1 tvg-id="Canal.TyC.Sports.ar" tvg-name="DEPORTES - TyC Sports INT (i)(720)" tvg-logo="https://1.bp.blogspot.com/-clt7G_R4DNw/Xg-MJOM_YMI/AAAAAAAAA6A/ulOuWvu97K0QvGGyHNHcANUkSMGPeRLGQCLcBGAsYHQ/s200/23.png" group-title="CANALES-DEPORTES",DEPORTES - TyC Sports INT (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9608
+#EXTINF:-1 tvg-id="Canal.1.(Colombia).ar" tvg-name="DEPORTES - TyC Sports INT (TV)(720)" tvg-logo="https://1.bp.blogspot.com/-clt7G_R4DNw/Xg-MJOM_YMI/AAAAAAAAA6A/ulOuWvu97K0QvGGyHNHcANUkSMGPeRLGQCLcBGAsYHQ/s200/23.png" group-title="CANALES-DEPORTES",DEPORTES - TyC Sports INT (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9609
+#EXTINF:-1 tvg-id="" tvg-name="DEPORTES - UFC (Z)(720)" tvg-logo="https://1.bp.blogspot.com/-T4uG5FYIDek/XhA6fXlKRQI/AAAAAAAAA8U/xRyQIitNaVsNGYmrK2TVTPJKiCITuGGoACLcBGAsYHQ/s200/32.png" group-title="CANALES-DEPORTES",DEPORTES - UFC (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9610
+#EXTINF:-1 tvg-id="Food.Network.USA.-.Eastern.Feed.us" tvg-name="DEPORTES - UFC Fight PASS (i)(720)" tvg-logo="https://1.bp.blogspot.com/-T4uG5FYIDek/XhA6fXlKRQI/AAAAAAAAA8U/xRyQIitNaVsNGYmrK2TVTPJKiCITuGGoACLcBGAsYHQ/s200/32.png" group-title="CANALES-DEPORTES",DEPORTES - UFC Fight PASS (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/9611
+#EXTINF:-1 tvg-id="Univision.(KLRA).Little.Rock,.AR.us" tvg-name="DEPORTES - Univision Deportes (Z)(720)" tvg-logo="https://i.ibb.co/8LD13Qvy/image.png" group-title="CANALES-DEPORTES",DEPORTES - Univision Deportes (Z)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/179537
+#EXTINF:-1 tvg-id="" tvg-name="US | Sunday NFL Red Zone" tvg-logo="https://www.rev.bs/wp-content/uploads/2021/09/REDZONE-LOGO-1-1024x478.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",US | Sunday NFL Red Zone
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198468
+#EXTINF:-1 tvg-id="" tvg-name="WWE SmackDown (2026-05-01 17:45:00)" tvg-logo="https://www.gustore.cl/img/estampados/11346/11346.png" group-title="EVENTOS PPV",WWE SmackDown (2026-05-01 17:45:00)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198469
+#EXTINF:-1 tvg-id="" tvg-name="Liga MX | 19:00 Tigres vs Chivas" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20279.png" group-title="EVENTOS PPV",Liga MX | 19:00 Tigres vs Chivas
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198470
+#EXTINF:-1 tvg-id="" tvg-name="Liga MX | 21:15 Atlas vs Cruz Azul" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20279.png" group-title="EVENTOS PPV",Liga MX | 21:15 Atlas vs Cruz Azul
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198471
+#EXTINF:-1 tvg-id="" tvg-name="Liga MX Fem | 16:00 América vs. FC Juárez" tvg-logo="https://images.seeklogo.com/logo-png/31/2/ligamx-femenil-logo-png_seeklogo-313609.png" group-title="EVENTOS PPV",Liga MX Fem | 16:00 América vs. FC Juárez
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198472
+#EXTINF:-1 tvg-id="" tvg-name="Liga MX Fem | Monterrey vs. Cruz Azul" tvg-logo="https://images.seeklogo.com/logo-png/31/2/ligamx-femenil-logo-png_seeklogo-313609.png" group-title="EVENTOS PPV",Liga MX Fem | Monterrey vs. Cruz Azul
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198473
+#EXTINF:-1 tvg-id="" tvg-name="Champions Fem | 07:00 OL Lyonnes vs. Arsenal" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/1/18/UEFA_Women%27s_Champions_League_logo_%282021%29.svg/995px-UEFA_Women%27s_Champions_League_logo_%282021%29.svg.png" group-title="EVENTOS PPV",Champions Fem | 07:00 OL Lyonnes vs. Arsenal
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198474
+#EXTINF:-1 tvg-id="" tvg-name="EPL | 08:00 Hrs | Wolves vs. Sunderland" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Premier-League-Logo.png" group-title="EVENTOS PPV",EPL | 08:00 Hrs | Wolves vs. Sunderland
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198475
+#EXTINF:-1 tvg-id="" tvg-name="EPL | 08:00 Hrs | Newcastle vs Brighton" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Premier-League-Logo.png" group-title="EVENTOS PPV",EPL | 08:00 Hrs | Newcastle vs Brighton
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198476
+#EXTINF:-1 tvg-id="" tvg-name="EPL | 08:00 Hrs | Brentford vs. West Ham" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Premier-League-Logo.png" group-title="EVENTOS PPV",EPL | 08:00 Hrs | Brentford vs. West Ham
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198477
+#EXTINF:-1 tvg-id="" tvg-name="EPL | 10:30 Hrs | Arsenal vs. Fulham" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Premier-League-Logo.png" group-title="EVENTOS PPV",EPL | 10:30 Hrs | Arsenal vs. Fulham
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198478
+#EXTINF:-1 tvg-id="" tvg-name="LES | 06:00 Hrs | Villarreal vs. Levante" tvg-logo="https://assets.laliga.com/assets/logos/LALIGA_EA_SPORTS_RGB_h_color/LALIGA_EA_SPORTS_RGB_h_color.png" group-title="EVENTOS PPV",LES | 06:00 Hrs | Villarreal vs. Levante
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198479
+#EXTINF:-1 tvg-id="" tvg-name="LES | 08:15 Hrs | Valencia vs. Atlético Madrid" tvg-logo="https://assets.laliga.com/assets/logos/LALIGA_EA_SPORTS_RGB_h_color/LALIGA_EA_SPORTS_RGB_h_color.png" group-title="EVENTOS PPV",LES | 08:15 Hrs | Valencia vs. Atlético Madrid
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198480
+#EXTINF:-1 tvg-id="" tvg-name="LES | 10:30 Hrs | Alavés vs. Ath. Club" tvg-logo="https://assets.laliga.com/assets/logos/LALIGA_EA_SPORTS_RGB_h_color/LALIGA_EA_SPORTS_RGB_h_color.png" group-title="EVENTOS PPV",LES | 10:30 Hrs | Alavés vs. Ath. Club
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198481
+#EXTINF:-1 tvg-id="" tvg-name="LES | 13:00 Hrs | Osasuna vs. Barcelona" tvg-logo="https://assets.laliga.com/assets/logos/LALIGA_EA_SPORTS_RGB_h_color/LALIGA_EA_SPORTS_RGB_h_color.png" group-title="EVENTOS PPV",LES | 13:00 Hrs | Osasuna vs. Barcelona
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198482
+#EXTINF:-1 tvg-id="" tvg-name="Serie A | 07:00 Hrs | Udinese vs. Torino" tvg-logo="https://www.fifplay.com/img/public/serie-a-logo-transparent.png" group-title="EVENTOS PPV",Serie A | 07:00 Hrs | Udinese vs. Torino
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198483
+#EXTINF:-1 tvg-id="" tvg-name="Serie A | 10:00 Hrs | Como vs. Napoli" tvg-logo="https://www.fifplay.com/img/public/serie-a-logo-transparent.png" group-title="EVENTOS PPV",Serie A | 10:00 Hrs | Como vs. Napoli
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198484
+#EXTINF:-1 tvg-id="" tvg-name="Serie A | 12:45 Hrs | Atalanta vs. Genoa" tvg-logo="https://www.fifplay.com/img/public/serie-a-logo-transparent.png" group-title="EVENTOS PPV",Serie A | 12:45 Hrs | Atalanta vs. Genoa
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198485
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 07:30 Hrs | Bremen vs. Augsburg" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 07:30 Hrs | Bremen vs. Augsburg
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198486
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 07:30 Hrs | Union Berlin vs. FC Köln" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 07:30 Hrs | Union Berlin vs. FC Köln
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198487
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 07:30 Hrs | Hoffenheim vs. Stuttgart" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 07:30 Hrs | Hoffenheim vs. Stuttgart
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198488
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 07:30 Hrs | Frankfurt vs. Hamburg" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 07:30 Hrs | Frankfurt vs. Hamburg
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198489
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 07:30 Hrs | FC Bayern vs. Heidenheim" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 07:30 Hrs | FC Bayern vs. Heidenheim
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198490
+#EXTINF:-1 tvg-id="" tvg-name="Bundesliga | 10:30 Hrs | Bayer 04 vs. Leipzig" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/German-Bundesliga-logo-1.jpg" group-title="EVENTOS PPV",Bundesliga | 10:30 Hrs | Bayer 04 vs. Leipzig
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198491
+#EXTINF:-1 tvg-id="" tvg-name="Ligue 1 | 07:00 Hrs | Nantes y Olympique de Marsella" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/9.png" group-title="EVENTOS PPV",Ligue 1 | 07:00 Hrs | Nantes y Olympique de Marsella
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198492
+#EXTINF:-1 tvg-id="" tvg-name="Ligue 1 | 09:00 Hrs | PSG vs Lorient" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/9.png" group-title="EVENTOS PPV",Ligue 1 | 09:00 Hrs | PSG vs Lorient
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198493
+#EXTINF:-1 tvg-id="" tvg-name="Ligue 1 | 11:00 Hrs | FC Metz vs Monaco" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/9.png" group-title="EVENTOS PPV",Ligue 1 | 11:00 Hrs | FC Metz vs Monaco
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198494
+#EXTINF:-1 tvg-id="" tvg-name="Ligue 1 | 13:05 Hrs | Nice vs Lens" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/9.png" group-title="EVENTOS PPV",Ligue 1 | 13:05 Hrs | Nice vs Lens
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198495
+#EXTINF:-1 tvg-id="" tvg-name="Portugal | 11:00 Famalicão vs Benfica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/S%C3%ADmbolo_da_Liga_Portuguesa_de_Futebol_Profissional.png" group-title="EVENTOS PPV",Portugal | 11:00 Famalicão vs Benfica
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198496
+#EXTINF:-1 tvg-id="" tvg-name="Portugal | 13:30 Porto vs Alverca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/S%C3%ADmbolo_da_Liga_Portuguesa_de_Futebol_Profissional.png" group-title="EVENTOS PPV",Portugal | 13:30 Porto vs Alverca
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198497
+#EXTINF:-1 tvg-id="" tvg-name="Colombia | 13:00 Boyacá Chicó vs Llaneros" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png" group-title="EVENTOS PPV",Colombia | 13:00 Boyacá Chicó vs Llaneros
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198498
+#EXTINF:-1 tvg-id="" tvg-name="Colombia | 15:00 Jaguares de Córdoba vs Cúcuta Deportivo" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1543.png" group-title="EVENTOS PPV",Colombia | 15:00 Jaguares de Córdoba vs Cúcuta Deportivo
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198499
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Millwall vs. Oxford United" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Millwall vs. Oxford United
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198500
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Hull City vs. Norwich City" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Hull City vs. Norwich City
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198501
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Wrexham AFC vs. Middlesbrough" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Wrexham AFC vs. Middlesbrough
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198502
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Ipswich Town vs. Queens Park Rangers" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Ipswich Town vs. Queens Park Rangers
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198503
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Derby County vs. Sheffield United" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Derby County vs. Sheffield United
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198504
+#EXTINF:-1 tvg-id="" tvg-name="Championship | 05:30 Preston North End vs. Southampton" tvg-logo="https://seeklogo.com/images/S/sky-bet-championship-logo-C4F6910987-seeklogo.com.png" group-title="EVENTOS PPV",Championship | 05:30 Preston North End vs. Southampton
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198505
+#EXTINF:-1 tvg-id="" tvg-name="Serie A Fem | 4:30 Napoli vs Juventus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Serie_A_Calcio_Femminile_logo_2020.png" group-title="EVENTOS PPV",Serie A Fem | 4:30 Napoli vs Juventus
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198506
+#EXTINF:-1 tvg-id="" tvg-name="Serie A Fem | 10:30 Roma vs Ternana" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Serie_A_Calcio_Femminile_logo_2020.png" group-title="EVENTOS PPV",Serie A Fem | 10:30 Roma vs Ternana
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198507
+#EXTINF:-1 tvg-id="" tvg-name="Eredivisie | 12:00 Ajax vs. PSV" tvg-logo="https://a3.espncdn.com/combiner/i?img=%2Fi%2Fleaguelogos%2Fsoccer%2F500%2F11.png" group-title="EVENTOS PPV",Eredivisie | 12:00 Ajax vs. PSV
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198508
+#EXTINF:-1 tvg-id="" tvg-name="Eredivisie | 13:00 N.E.C. vs. Telstar" tvg-logo="https://a3.espncdn.com/combiner/i?img=%2Fi%2Fleaguelogos%2Fsoccer%2F500%2F11.png" group-title="EVENTOS PPV",Eredivisie | 13:00 N.E.C. vs. Telstar
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198509
+#EXTINF:-1 tvg-id="" tvg-name="LSmartBank | 8:15 Cultural Leonesa vs Cádiz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/512px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="EVENTOS PPV",LSmartBank | 8:15 Cultural Leonesa vs Cádiz
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198510
+#EXTINF:-1 tvg-id="" tvg-name="LSmartBank | 10:30 CD Castellon vs Córdoba" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/512px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="EVENTOS PPV",LSmartBank | 10:30 CD Castellon vs Córdoba
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198511
+#EXTINF:-1 tvg-id="" tvg-name="LSmartBank | 13:00 Eibar vs Málaga" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/512px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png" group-title="EVENTOS PPV",LSmartBank | 13:00 Eibar vs Málaga
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198512
+#EXTINF:-1 tvg-id="" tvg-name="Turquía | 11:00 Fenerbahce vs. Istanbul Basaksehir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/S%C3%BCper_Lig_logo.svg/2160px-S%C3%BCper_Lig_logo.svg_logo.png" group-title="EVENTOS PPV",Turquía | 11:00 Fenerbahce vs. Istanbul Basaksehir
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198513
+#EXTINF:-1 tvg-id="" tvg-name="Turquía | 11:00 Trabzonspor vs. Goztepe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/S%C3%BCper_Lig_logo.svg/2160px-S%C3%BCper_Lig_logo.svg_logo.png" group-title="EVENTOS PPV",Turquía | 11:00 Trabzonspor vs. Goztepe
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198514
+#EXTINF:-1 tvg-id="" tvg-name="MLS 01 | 11:00 Toronto vs. San Jose" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 01 | 11:00 Toronto vs. San Jose
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198515
+#EXTINF:-1 tvg-id="" tvg-name="MLS 02 | 12:30 Kansas City vs. Seattle" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 02 | 12:30 Kansas City vs. Seattle
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198516
+#EXTINF:-1 tvg-id="" tvg-name="MLS 03 | 14:45 Salt Lake vs. Portland" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 03 | 14:45 Salt Lake vs. Portland
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198517
+#EXTINF:-1 tvg-id="" tvg-name="MLS 04 | 17:15 Miami vs. Orlando (Spanish)" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 04 | 17:15 Miami vs. Orlando (Spanish)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198518
+#EXTINF:-1 tvg-id="" tvg-name="MLS 05 | 17:15 Miami vs. Orlando (English)" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 05 | 17:15 Miami vs. Orlando (English)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198519
+#EXTINF:-1 tvg-id="" tvg-name="MLS 06 | 17:30 New England vs. Charlotte" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 06 | 17:30 New England vs. Charlotte
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198520
+#EXTINF:-1 tvg-id="" tvg-name="MLS 07 | 17:30 Atlanta vs. Montréal" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 07 | 17:30 Atlanta vs. Montréal
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198521
+#EXTINF:-1 tvg-id="" tvg-name="MLS 08 | 17:30 New York vs. Dallas" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 08 | 17:30 New York vs. Dallas
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198522
+#EXTINF:-1 tvg-id="" tvg-name="MLS 09 | 17:30 Philadelphia vs. Nashville" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 09 | 17:30 Philadelphia vs. Nashville
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198523
+#EXTINF:-1 tvg-id="" tvg-name="MLS 10 | 17:30 Columbus vs. Minnesota" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 10 | 17:30 Columbus vs. Minnesota
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198524
+#EXTINF:-1 tvg-id="" tvg-name="MLS 11 | 18:30 Chicago vs. Cincinnati" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 11 | 18:30 Chicago vs. Cincinnati
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198525
+#EXTINF:-1 tvg-id="" tvg-name="MLS 12 | 18:30 Houston vs. Colorado" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 12 | 18:30 Houston vs. Colorado
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198526
+#EXTINF:-1 tvg-id="" tvg-name="MLS 13 | 19:30 San Diego vs. LAFC" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 13 | 19:30 San Diego vs. LAFC
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198527
+#EXTINF:-1 tvg-id="" tvg-name="MLS 14 | 20:30 LA vs. Vancouver" tvg-logo="https://www.sportsmediawatch.com/wp-content/uploads/2015/03/mlslogo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLS 14 | 20:30 LA vs. Vancouver
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198528
+#EXTINF:-1 tvg-id="" tvg-name="USL League One | 15:00 Portland Hearts of Pine vs. New York Cosmos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/USL_League_One_vert_dark_logo.svg/1200px-USL_League_One_vert_dark_logo.svg.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",USL League One | 15:00 Portland Hearts of Pine vs. New York Cosmos
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198529
+#EXTINF:-1 tvg-id="" tvg-name="USL Championship | 15:00 Loudoun United FC vs. Oakland Roots SC" tvg-logo="https://cdn1.sportngin.com/attachments/photo/5465-114093106/Chmp-Logo-Abb-Light-400x400_large.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",USL Championship | 15:00 Loudoun United FC vs. Oakland Roots SC
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198530
+#EXTINF:-1 tvg-id="" tvg-name="USL Championship | 17:00 Miami FC vs. Brooklyn FC" tvg-logo="https://cdn1.sportngin.com/attachments/photo/5465-114093106/Chmp-Logo-Abb-Light-400x400_large.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",USL Championship | 17:00 Miami FC vs. Brooklyn FC
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198531
+#EXTINF:-1 tvg-id="" tvg-name="USL League One | 17:00 FC Naples vs. One Knoxville SC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/USL_League_One_vert_dark_logo.svg/1200px-USL_League_One_vert_dark_logo.svg.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",USL League One | 17:00 FC Naples vs. One Knoxville SC
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198532
+#EXTINF:-1 tvg-id="" tvg-name="USL Championship | 17:00 Pittsburgh Riverhounds SC vs. Phoenix Rising FC" tvg-logo="https://cdn1.sportngin.com/attachments/photo/5465-114093106/Chmp-Logo-Abb-Light-400x400_large.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",USL Championship | 17:00 Pittsburgh Riverhounds SC vs. Phoenix Rising FC
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198533
+#EXTINF:-1 tvg-id="" tvg-name="Uruguay | 09:30 Juventud vs. Montevideo Wanderers" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMhrbB2fnxlNQnMLa-CNayvWFEOIW5iOfsQ&s_logo.png" group-title="EVENTOS PPV",Uruguay | 09:30 Juventud vs. Montevideo Wanderers
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198534
+#EXTINF:-1 tvg-id="" tvg-name="Uruguay | 12:30 Cerro vs. Deportivo Maldonado" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMhrbB2fnxlNQnMLa-CNayvWFEOIW5iOfsQ&s_logo.png" group-title="EVENTOS PPV",Uruguay | 12:30 Cerro vs. Deportivo Maldonado
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198535
+#EXTINF:-1 tvg-id="" tvg-name="Uruguay | 15:30 Liverpool FC vs. Danubio" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMhrbB2fnxlNQnMLa-CNayvWFEOIW5iOfsQ&s_logo.png" group-title="EVENTOS PPV",Uruguay | 15:30 Liverpool FC vs. Danubio
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198536
+#EXTINF:-1 tvg-id="" tvg-name="Albania | 08:00 Vora vs AF Elbasani" tvg-logo="https://futboljobs.com/wp-content/uploads/emblems/04744932f3b2270a72f45774eae1f99a.png" group-title="EVENTOS PPV",Albania | 08:00 Vora vs AF Elbasani
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198537
+#EXTINF:-1 tvg-id="" tvg-name="Albania | 08:00 Vllaznia Shkodër vs Bylis Ballsh" tvg-logo="https://futboljobs.com/wp-content/uploads/emblems/04744932f3b2270a72f45774eae1f99a.png" group-title="EVENTOS PPV",Albania | 08:00 Vllaznia Shkodër vs Bylis Ballsh
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198538
+#EXTINF:-1 tvg-id="" tvg-name="Albania | 08:00 Teuta Durrës vs Tirana" tvg-logo="https://futboljobs.com/wp-content/uploads/emblems/04744932f3b2270a72f45774eae1f99a.png" group-title="EVENTOS PPV",Albania | 08:00 Teuta Durrës vs Tirana
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198539
+#EXTINF:-1 tvg-id="" tvg-name="Albania | 08:00 Partizán Tirana vs Flamurtari Vlorë" tvg-logo="https://futboljobs.com/wp-content/uploads/emblems/04744932f3b2270a72f45774eae1f99a.png" group-title="EVENTOS PPV",Albania | 08:00 Partizán Tirana vs Flamurtari Vlorë
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198540
+#EXTINF:-1 tvg-id="" tvg-name="Albania | 08:00 Dinamo Tirana vs Egnatia Rrogozhinë" tvg-logo="https://futboljobs.com/wp-content/uploads/emblems/04744932f3b2270a72f45774eae1f99a.png" group-title="EVENTOS PPV",Albania | 08:00 Dinamo Tirana vs Egnatia Rrogozhinë
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198541
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 11:00 Barracas Central vs Banfield" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 11:00 Barracas Central vs Banfield
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198542
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 11:30 Lanús vs Deportivo Riestra" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 11:30 Lanús vs Deportivo Riestra
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198543
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 13:15 Central Córdoba SdE vs Boca Juniors" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 13:15 Central Córdoba SdE vs Boca Juniors
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198544
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 15:45 San Lorenzo vs Independiente" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 15:45 San Lorenzo vs Independiente
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198545
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 15:45 Unión vs Talleres de Córdoba" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 15:45 Unión vs Talleres de Córdoba
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198546
+#EXTINF:-1 tvg-id="" tvg-name="Arg | 18:15 Platense vs Estudiantes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Superliga_Argentina_Logo.png" group-title="EVENTOS PPV",Arg | 18:15 Platense vs Estudiantes
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198547
+#EXTINF:-1 tvg-id="" tvg-name="Brasileirao | 13:00 Botafogo vs Remo" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Campeonato-Brasileiro-S%C3%A9rie-A-logo.png" group-title="EVENTOS PPV",Brasileirao | 13:00 Botafogo vs Remo
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198548
+#EXTINF:-1 tvg-id="" tvg-name="Brasileirao | 15:30 Palmeiras vs Santos" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Campeonato-Brasileiro-S%C3%A9rie-A-logo.png" group-title="EVENTOS PPV",Brasileirao | 15:30 Palmeiras vs Santos
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198549
+#EXTINF:-1 tvg-id="" tvg-name="Brasileirao | 15:30 Vitória vs Coritiba" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Campeonato-Brasileiro-S%C3%A9rie-A-logo.png" group-title="EVENTOS PPV",Brasileirao | 15:30 Vitória vs Coritiba
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198550
+#EXTINF:-1 tvg-id="" tvg-name="Brasileirao | 17:30 Athletico Paranaense vs Grêmio" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Campeonato-Brasileiro-S%C3%A9rie-A-logo.png" group-title="EVENTOS PPV",Brasileirao | 17:30 Athletico Paranaense vs Grêmio
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198551
+#EXTINF:-1 tvg-id="" tvg-name="Brasileirao | 18:00 Cruzeiro vs Atlético Mineiro" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Campeonato-Brasileiro-S%C3%A9rie-A-logo.png" group-title="EVENTOS PPV",Brasileirao | 18:00 Cruzeiro vs Atlético Mineiro
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198552
+#EXTINF:-1 tvg-id="" tvg-name="Copa Chile | 10:30 Hrs | A. Italiano vs U. La Calera" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2026/03/LOGO-CDLL-HOME-300x300.png" group-title="EVENTOS PPV",Copa Chile | 10:30 Hrs | A. Italiano vs U. La Calera
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198553
+#EXTINF:-1 tvg-id="" tvg-name="Copa Chile | 13:00 Hrs | Everton vs Palestino" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2026/03/LOGO-CDLL-HOME-300x300.png" group-title="EVENTOS PPV",Copa Chile | 13:00 Hrs | Everton vs Palestino
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198554
+#EXTINF:-1 tvg-id="" tvg-name="Copa Chile | 13:00 Hrs | Dep. La Serena vs U. de Chile" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2026/03/LOGO-CDLL-HOME-300x300.png" group-title="EVENTOS PPV",Copa Chile | 13:00 Hrs | Dep. La Serena vs U. de Chile
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198555
+#EXTINF:-1 tvg-id="" tvg-name="Copa Chile | 18:00 Hrs | Ñublense vs Cobresal" tvg-logo="https://www.campeonatochileno.cl/wp-content/uploads/2026/03/LOGO-CDLL-HOME-300x300.png" group-title="EVENTOS PPV",Copa Chile | 18:00 Hrs | Ñublense vs Cobresal
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198556
+#EXTINF:-1 tvg-id="" tvg-name="Segunda Chile | 15:30 Hrs | Dep. Santa Cruz vs Dep. Iquique" tvg-logo="https://cdn.footystats.org/img/competitions/chile-primera-b.png" group-title="EVENTOS PPV",Segunda Chile | 15:30 Hrs | Dep. Santa Cruz vs Dep. Iquique
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198557
+#EXTINF:-1 tvg-id="" tvg-name="Segunda Chile | 18:00 Hrs | Rangers vs Dep. Puerto Montt" tvg-logo="https://cdn.footystats.org/img/competitions/chile-primera-b.png" group-title="EVENTOS PPV",Segunda Chile | 18:00 Hrs | Rangers vs Dep. Puerto Montt
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198558
+#EXTINF:-1 tvg-id="" tvg-name="Costa Rica | 20:00 Cartaginés vs Herediano" tvg-logo="https://www.thesportsdb.com/images/media/league/badge/97r4et1716292122.png" group-title="EVENTOS PPV",Costa Rica | 20:00 Cartaginés vs Herediano
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198559
+#EXTINF:-1 tvg-id="" tvg-name="Ecuador | 13:00 Deportivo Cuenca vs Técnico Universitario" tvg-logo="https://www.zerozero.pt/img/logos/competicoes/274_imgbank_d1_20250313153049.png" group-title="EVENTOS PPV",Ecuador | 13:00 Deportivo Cuenca vs Técnico Universitario
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198560
+#EXTINF:-1 tvg-id="" tvg-name="Ecuador | 15:30 LDU Quito vs Guayaquil City" tvg-logo="https://www.zerozero.pt/img/logos/competicoes/274_imgbank_d1_20250313153049.png" group-title="EVENTOS PPV",Ecuador | 15:30 LDU Quito vs Guayaquil City
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198561
+#EXTINF:-1 tvg-id="" tvg-name="Ecuador | 18:00 Barcelona vs Manta" tvg-logo="https://www.zerozero.pt/img/logos/competicoes/274_imgbank_d1_20250313153049.png" group-title="EVENTOS PPV",Ecuador | 18:00 Barcelona vs Manta
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198562
+#EXTINF:-1 tvg-id="" tvg-name="2 Bundesliga | 05:00 Holstein Kiel vs. Braunschweig" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/c/cc/2._Bundesliga_logo.png" group-title="EVENTOS PPV",2 Bundesliga | 05:00 Holstein Kiel vs. Braunschweig
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198563
+#EXTINF:-1 tvg-id="" tvg-name="2 Bundesliga | 05:00 Dynamo vs. Kaiserslautern" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/c/cc/2._Bundesliga_logo.png" group-title="EVENTOS PPV",2 Bundesliga | 05:00 Dynamo vs. Kaiserslautern
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198564
+#EXTINF:-1 tvg-id="" tvg-name="2 Bundesliga | 05:00 Arminia Bielefeld vs. Vfl Bochum" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/c/cc/2._Bundesliga_logo.png" group-title="EVENTOS PPV",2 Bundesliga | 05:00 Arminia Bielefeld vs. Vfl Bochum
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198565
+#EXTINF:-1 tvg-id="" tvg-name="2 Bundesliga | 12:30 Schalke 04 vs. Fortuna Dusseldorf" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/c/cc/2._Bundesliga_logo.png" group-title="EVENTOS PPV",2 Bundesliga | 12:30 Schalke 04 vs. Fortuna Dusseldorf
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198566
+#EXTINF:-1 tvg-id="" tvg-name="3 Bundesliga | 06:00 Hansa Rostock vs. Alemannia" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/6e/3._Liga_logo_%282014%29.png" group-title="EVENTOS PPV",3 Bundesliga | 06:00 Hansa Rostock vs. Alemannia
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198567
+#EXTINF:-1 tvg-id="" tvg-name="3 Bundesliga | 08:30 Viktoria Koln vs. SSV Ulm" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/6/6e/3._Liga_logo_%282014%29.png" group-title="EVENTOS PPV",3 Bundesliga | 08:30 Viktoria Koln vs. SSV Ulm
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198568
+#EXTINF:-1 tvg-id="" tvg-name="Guatemala | 15:00 Mixco vs Cobán Imperial" tvg-logo="https://ligagt.org/ft/wp-content/uploads/2023/01/LIGA-GUATE-LOGOfinal-01-e1674594169324.png" group-title="EVENTOS PPV",Guatemala | 15:00 Mixco vs Cobán Imperial
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198569
+#EXTINF:-1 tvg-id="" tvg-name="Polonia | 12:15 Motor Lublin vs Lech Poznań" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Logo_ekstraklasa.png" group-title="EVENTOS PPV",Polonia | 12:15 Motor Lublin vs Lech Poznań
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198570
+#EXTINF:-1 tvg-id="" tvg-name="SAUDI PRO LEAGUE | 12:00 Al-Hazem vs Al-Hilal" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="EVENTOS PPV",SAUDI PRO LEAGUE | 12:00 Al-Hazem vs Al-Hilal
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198571
+#EXTINF:-1 tvg-id="" tvg-name="Liga F | 10:30 Sevilla vs. Real Madrid" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b3/Ligafwomen.svg/1280px-Ligafwomen.svg.png" group-title="EVENTOS PPV",Liga F | 10:30 Sevilla vs. Real Madrid
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198572
+#EXTINF:-1 tvg-id="" tvg-name="MLB 01 | 11:35 Yankees vs Orioles" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 01 | 11:35 Yankees vs Orioles
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198573
+#EXTINF:-1 tvg-id="" tvg-name="MLB 02 | 12:10 Twins vs Blue Jays" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 02 | 12:10 Twins vs Blue Jays
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198574
+#EXTINF:-1 tvg-id="" tvg-name="MLB 03 | 12:20 Cubs vs Diamondbacks" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 03 | 12:20 Cubs vs Diamondbacks
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198575
+#EXTINF:-1 tvg-id="" tvg-name="MLB 04 | 14:05 Athletics vs Guardians" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 04 | 14:05 Athletics vs Guardians
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198576
+#EXTINF:-1 tvg-id="" tvg-name="MLB 05 | 14:05 Pirates vs Reds" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 05 | 14:05 Pirates vs Reds
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198577
+#EXTINF:-1 tvg-id="" tvg-name="MLB 06 | 14:05 Nationals vs Brewers" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 06 | 14:05 Nationals vs Brewers
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198578
+#EXTINF:-1 tvg-id="" tvg-name="MLB 07 | 14:10 Red Sox vs Astros" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 07 | 14:10 Red Sox vs Astros
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198579
+#EXTINF:-1 tvg-id="" tvg-name="MLB 08 | 14:10 Red Sox vs Astros Español" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 08 | 14:10 Red Sox vs Astros Español
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198580
+#EXTINF:-1 tvg-id="" tvg-name="MLB 09 | 14:10 Marlins vs Phillies" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 09 | 14:10 Marlins vs Phillies
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198581
+#EXTINF:-1 tvg-id="" tvg-name="MLB 10 | 16:10 Rays vs Giants" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 10 | 16:10 Rays vs Giants
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198582
+#EXTINF:-1 tvg-id="" tvg-name="MLB 11 | 17:15 Tigers vs Rangers" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 11 | 17:15 Tigers vs Rangers
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198583
+#EXTINF:-1 tvg-id="" tvg-name="MLB 12 | 17:15 Dodgers vs St. Louis Cardinals" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 12 | 17:15 Dodgers vs St. Louis Cardinals
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198584
+#EXTINF:-1 tvg-id="" tvg-name="MLB 13 | 17:15 Dodgers vs St. Louis Cardinals Español" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 13 | 17:15 Dodgers vs St. Louis Cardinals Español
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198585
+#EXTINF:-1 tvg-id="" tvg-name="MLB 14 | 18:10 Rockies vs Braves" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 14 | 18:10 Rockies vs Braves
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198586
+#EXTINF:-1 tvg-id="" tvg-name="MLB 15 | 18:40 Padres vs White Sox" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 15 | 18:40 Padres vs White Sox
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198587
+#EXTINF:-1 tvg-id="" tvg-name="MLB 16 | 19:38 Angels vs Mets" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 16 | 19:38 Angels vs Mets
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198588
+#EXTINF:-1 tvg-id="" tvg-name="MLB 17 | 19:40 Mariners vs Royals" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fmlb.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",MLB 17 | 19:40 Mariners vs Royals
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198589
+#EXTINF:-1 tvg-id="" tvg-name="LMB 01 | 16:00 Diablos Rojos vs Oaxaca" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 01 | 16:00 Diablos Rojos vs Oaxaca
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198590
+#EXTINF:-1 tvg-id="" tvg-name="LMB 02 | 17:00 Sultanes de Monterrey vs Charros de Jalisco" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 02 | 17:00 Sultanes de Monterrey vs Charros de Jalisco
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198591
+#EXTINF:-1 tvg-id="" tvg-name="LMB 03 | 18:00 Veracruz vs Quintana Roo" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 03 | 18:00 Veracruz vs Quintana Roo
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198592
+#EXTINF:-1 tvg-id="" tvg-name="LMB 04 | 18:00 Queretaro vs Campeche" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 04 | 18:00 Queretaro vs Campeche
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198593
+#EXTINF:-1 tvg-id="" tvg-name="LMB 05 | 18:00 Saltillo vs Caliente de Durango" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 05 | 18:00 Saltillo vs Caliente de Durango
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198594
+#EXTINF:-1 tvg-id="" tvg-name="LMB 06 | 18:30 Laguna vs Chihuahua" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 06 | 18:30 Laguna vs Chihuahua
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198595
+#EXTINF:-1 tvg-id="" tvg-name="LMB 07 | 19:00 Tabasco vs Bravos de Leon" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 07 | 19:00 Tabasco vs Bravos de Leon
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198596
+#EXTINF:-1 tvg-id="" tvg-name="LMB 08 | 19:00 Yucatan vs Puebla" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 08 | 19:00 Yucatan vs Puebla
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198597
+#EXTINF:-1 tvg-id="" tvg-name="LMB 09 | 19:45 Monclova vs Dos Laredos" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 09 | 19:45 Monclova vs Dos Laredos
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198598
+#EXTINF:-1 tvg-id="" tvg-name="LMB 10 | 20:05 Toros de Tijuana vs Aguascalientes" tvg-logo="https://r2.thesportsdb.com/images/media/league/logo/f975vs1625460045.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",LMB 10 | 20:05 Toros de Tijuana vs Aguascalientes
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198599
+#EXTINF:-1 tvg-id="" tvg-name="Beisbol | 18:00 Bananas vs. Tailgaters" tvg-logo="https://roundtherocktx.com/wp-content/uploads/2025/10/RRE-and-Savannah-Bananas-2026-Header.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Beisbol | 18:00 Bananas vs. Tailgaters
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198600
+#EXTINF:-1 tvg-id="" tvg-name="Beisbol | Liga Japon 23:00 Tohoku vs Fukuoka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/NPB_logo.svg/1280px-NPB_logo.svg.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Beisbol | Liga Japon 23:00 Tohoku vs Fukuoka
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198601
+#EXTINF:-1 tvg-id="" tvg-name="NBA 01 | May-2-2026 6:30PM | Philadelphia 76ers at Boston Celtics" tvg-logo="https://1000marcas.net/wp-content/uploads/2019/12/NBA-Logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",NBA 01 | May-2-2026 6:30PM | Philadelphia 76ers at Boston Celtics
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198602
+#EXTINF:-1 tvg-id="" tvg-name="Basket | ACB 10:00 Joventut vs. Malaga" tvg-logo="https://i.pinimg.com/736x/75/b8/54/75b854e78649f07764afdd8652dd0c83.jpg" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Basket | ACB 10:00 Joventut vs. Malaga
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198603
+#EXTINF:-1 tvg-id="" tvg-name="Basket | BAL 08:00 Ville de Dakar vs JCA Kings" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/8/84/BAL-logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Basket | BAL 08:00 Ville de Dakar vs JCA Kings
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198604
+#EXTINF:-1 tvg-id="" tvg-name="Basket | BAL 11:00 FUS Rabat vs Club Africain" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/8/84/BAL-logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Basket | BAL 11:00 FUS Rabat vs Club Africain
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198605
+#EXTINF:-1 tvg-id="" tvg-name="Basket | BBL 10:30 Ratiopharm Ulm vs Wurzburg" tvg-logo="https://r2.thesportsdb.com/images/media/league/badge/ssgkzq1550038219.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Basket | BBL 10:30 Ratiopharm Ulm vs Wurzburg
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198606
+#EXTINF:-1 tvg-id="" tvg-name="Basket | NBL 21:00 Nuggets vs. Rams" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e4/NBL_Logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Basket | NBL 21:00 Nuggets vs. Rams
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198607
+#EXTINF:-1 tvg-id="" tvg-name="F Americano | UFL 10:00 Renegades vs. DC Defenders" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/43/United_Football_League_2024_logo_black.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",F Americano | UFL 10:00 Renegades vs. DC Defenders
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198608
+#EXTINF:-1 tvg-id="" tvg-name="F Americano | LFA 19:00 Osos vs Mexicas" tvg-logo="https://images.seeklogo.com/logo-png/62/2/lfa-2025-logo-png_seeklogo-621075.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",F Americano | LFA 19:00 Osos vs Mexicas
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198609
+#EXTINF:-1 tvg-id="" tvg-name="NHL 01 | 18:00 Flyers vs. Hurricanes" tvg-logo="https://1000logos.net/wp-content/uploads/2017/05/NHL-logo.jpg" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",NHL 01 | 18:00 Flyers vs. Hurricanes
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198610
+#EXTINF:-1 tvg-id="" tvg-name="Hockey | PWHL 17:00 Boston Fleet vs Ottawa Charge" tvg-logo="https://1000logos.net/wp-content/uploads/2024/10/PWHL-Logo.jpg" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Hockey | PWHL 17:00 Boston Fleet vs Ottawa Charge
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198611
+#EXTINF:-1 tvg-id="" tvg-name="Hockey | Mundial Sub18 07:00 Rep Checa vs Letonia" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/42/2026_IIHF_U18_Women%27s_World_Championship_Division_III_logo.png/250px-2026_IIHF_U18_Women%27s_World_Championship_Division_III_logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Hockey | Mundial Sub18 07:00 Rep Checa vs Letonia
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198612
+#EXTINF:-1 tvg-id="" tvg-name="Hockey | Mundial Sub18 11:00 Eslovaquia vs Suecia" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/42/2026_IIHF_U18_Women%27s_World_Championship_Division_III_logo.png/250px-2026_IIHF_U18_Women%27s_World_Championship_Division_III_logo.png" group-title="DEPORTES PPV (NBA,MLS,NFL,MLB,NHL)",Hockey | Mundial Sub18 11:00 Eslovaquia vs Suecia
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198613
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 05:30 PGA TOUR: Main Feed PGA TOUR LIVE BetCast" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 05:30 PGA TOUR: Main Feed PGA TOUR LIVE BetCast
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198614
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 06:15 PGA TOUR: Main Feed PGA TOUR LIVE BetCast Featured Group" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 06:15 PGA TOUR: Main Feed PGA TOUR LIVE BetCast Featured Group
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198615
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 06:15 PGA TOUR: PGA TOUR LIVE BetCast Featured Groups" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 06:15 PGA TOUR: PGA TOUR LIVE BetCast Featured Groups
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198616
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 06:30 PGA TOUR: Main Feed PGA TOUR LIVE BetCast Marquee Group" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 06:30 PGA TOUR: Main Feed PGA TOUR LIVE BetCast Marquee Group
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198617
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 06:30 PGA TOUR: Main Feed Marquee Group" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 06:30 PGA TOUR: Main Feed Marquee Group
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198618
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 06:30 PGA TOUR: PGA TOUR LIVE BetCast Featured Groups Marquee Group" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 06:30 PGA TOUR: PGA TOUR LIVE BetCast Featured Groups Marquee Group
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198619
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 1 Featured Hole #13" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 1 Featured Hole #13
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198620
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 2 Featured Hole #13" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 2 Featured Hole #13
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198621
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 10:00 PGA TOUR Featured Group 1 Featured Group 2 Featured Hole #13" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 10:00 PGA TOUR Featured Group 1 Featured Group 2 Featured Hole #13
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198622
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 10:00 PGA TOUR: Featured Group 1 Featured Group 2 Featured Hole #13" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 10:00 PGA TOUR: Featured Group 1 Featured Group 2 Featured Hole #13
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198623
+#EXTINF:-1 tvg-id="" tvg-name="Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 2" tvg-logo="https://a4.espncdn.com/combiner/i?img=%2Fi%2Fespn%2Fmisc_logos%2F500%2Fpga_tour.png" group-title="EVENTOS PPV",Golf | 10:00 PGA TOUR: PGA TOUR LIVE BetCast Featured Group 2
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198624
+#EXTINF:-1 tvg-id="" tvg-name="F1 | 10:00 Grand Prix Miami: Sprint" tvg-logo="https://corp.formula1.com/wp-content/uploads/2022/02/cryptomiamialock.jpg" group-title="EVENTOS PPV",F1 | 10:00 Grand Prix Miami: Sprint
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198625
+#EXTINF:-1 tvg-id="" tvg-name="F1 | 14:00 Grand Prix Miami: Qualifying" tvg-logo="https://corp.formula1.com/wp-content/uploads/2022/02/cryptomiamialock.jpg" group-title="EVENTOS PPV",F1 | 14:00 Grand Prix Miami: Qualifying
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198626
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 11:00 AMA Supercross Race Day Live: Denver" tvg-logo="https://images.seeklogo.com/logo-png/0/3/ama-motocross-logo-png_seeklogo-7595.png" group-title="EVENTOS PPV",Motor | 11:00 AMA Supercross Race Day Live: Denver
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198627
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 17:00 AMA Supercross Rd. 16: Denver" tvg-logo="https://images.seeklogo.com/logo-png/0/3/ama-motocross-logo-png_seeklogo-7595.png" group-title="EVENTOS PPV",Motor | 17:00 AMA Supercross Rd. 16: Denver
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198628
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 08:15 Formula E Berlin E-Prix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/Formula_E_Logo.png" group-title="EVENTOS PPV",Motor | 08:15 Formula E Berlin E-Prix
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198629
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 09:45 IMSA Mustang Laguna Seca R1" tvg-logo="https://www.imsa.com/wp-content/uploads/sites/32/2025/03/17/StubHub_IMSA_Logo_RGB.png" group-title="EVENTOS PPV",Motor | 09:45 IMSA Mustang Laguna Seca R1
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198630
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 13:40 IMSA MPC At Laguna Seca" tvg-logo="https://www.imsa.com/wp-content/uploads/sites/32/2025/03/17/StubHub_IMSA_Logo_RGB.png" group-title="EVENTOS PPV",Motor | 13:40 IMSA MPC At Laguna Seca
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198631
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 16:10 IMSA Laguna Seca Qualifying" tvg-logo="https://www.imsa.com/wp-content/uploads/sites/32/2025/03/17/StubHub_IMSA_Logo_RGB.png" group-title="EVENTOS PPV",Motor | 16:10 IMSA Laguna Seca Qualifying
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198632
+#EXTINF:-1 tvg-id="" tvg-name="Motor | 17:30 IMSA Super Trofeo Laguna Seca R1" tvg-logo="https://www.imsa.com/wp-content/uploads/sites/32/2025/03/17/StubHub_IMSA_Logo_RGB.png" group-title="EVENTOS PPV",Motor | 17:30 IMSA Super Trofeo Laguna Seca R1
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198633
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 04:00 Inoue vs. Nakatani" tvg-logo="https://assets.izquierdazo.com/__export/1777571003479/sites/izquierdazo/img/2026/04/30/naoya_inoue_vs_junto_nakatani.png_629081202.png" group-title="EVENTOS PPV",BOX | 04:00 Inoue vs. Nakatani
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198634
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 04:00 Inoue vs. Nakatani Español" tvg-logo="https://assets.izquierdazo.com/__export/1777571003479/sites/izquierdazo/img/2026/04/30/naoya_inoue_vs_junto_nakatani.png_629081202.png" group-title="EVENTOS PPV",BOX | 04:00 Inoue vs. Nakatani Español
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198635
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 10:45 Walker vs. Eggington: Prelims" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dd/DAZN_BoxedLogo_01_RGB.png" group-title="EVENTOS PPV",BOX | 10:45 Walker vs. Eggington: Prelims
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198636
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 12:00 Walker vs. Eggington: Maind Cards" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/dd/DAZN_BoxedLogo_01_RGB.png" group-title="EVENTOS PPV",BOX | 12:00 Walker vs. Eggington: Maind Cards
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198637
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 15:30 Benavidez vs. Zurdo: Prelims" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.29548c26-1e2a-4a77-8bdb-c42167ec27f4/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpg" group-title="EVENTOS PPV",BOX | 15:30 Benavidez vs. Zurdo: Prelims
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198638
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 18:00 Benavidez vs. Zurdo: Maind Cards Español" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.29548c26-1e2a-4a77-8bdb-c42167ec27f4/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpg" group-title="EVENTOS PPV",BOX | 18:00 Benavidez vs. Zurdo: Maind Cards Español
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198639
+#EXTINF:-1 tvg-id="" tvg-name="BOX | 18:00 Benavidez vs. Zurdo: Maind Cards" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.29548c26-1e2a-4a77-8bdb-c42167ec27f4/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpg" group-title="EVENTOS PPV",BOX | 18:00 Benavidez vs. Zurdo: Maind Cards
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198640
+#EXTINF:-1 tvg-id="" tvg-name="UFC | 02:20 UFC Fight Night: Maddalena vs Prates English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/960px-UFC_Fight_Pass_Logo.svg.png" group-title="EVENTOS PPV",UFC | 02:20 UFC Fight Night: Maddalena vs Prates English
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198641
+#EXTINF:-1 tvg-id="" tvg-name="UFC | 02:20 UFC Fight Night: Maddalena vs Prates Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/960px-UFC_Fight_Pass_Logo.svg.png" group-title="EVENTOS PPV",UFC | 02:20 UFC Fight Night: Maddalena vs Prates Español
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198642
+#EXTINF:-1 tvg-id="" tvg-name="UFC | 05:00 UFC Fight Night: Maddalena vs Prates Multiview" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/960px-UFC_Fight_Pass_Logo.svg.png" group-title="EVENTOS PPV",UFC | 05:00 UFC Fight Night: Maddalena vs Prates Multiview
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198643
+#EXTINF:-1 tvg-id="" tvg-name="Ecuestre | 10:00 Kentucky Derby" tvg-logo="https://s1.ticketm.net/dam/a/9b6/da68fe18-26d2-422c-89c1-f22cb45e09b6_1832961_RETINA_PORTRAIT_3_2.jpg" group-title="EVENTOS PPV",Ecuestre | 10:00 Kentucky Derby
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198644
+#EXTINF:-1 tvg-id="" tvg-name="Lacrosse | NLL 17:30 Thunderbirds vs. Swarm" tvg-logo="https://www.nll.com/wp-content/uploads/2020/11/Logo_Evolution.jpg" group-title="EVENTOS PPV",Lacrosse | NLL 17:30 Thunderbirds vs. Swarm
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/198645
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BEIN LALIGA 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BEIN LALIGA 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161871
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BEIN SPORTS LA LIGA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BEIN SPORTS LA LIGA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161872
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DEPORTE 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DEPORTE 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161873
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DEPORTE 3 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DEPORTE 3 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161874
+#EXTINF:-1 tvg-id="" tvg-name="ESP - LA LIGA 2 TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - LA LIGA 2 TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161875
+#EXTINF:-1 tvg-id="" tvg-name="ESP - LA LIGA TV (M)(720) BAR" tvg-logo="" group-title="ESPAÑA",ESP - LA LIGA TV (M)(720) BAR
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161877
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DEPORTES (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DEPORTES (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161878
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR FOTBOL F(M)(720) 4K" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR FOTBOL F(M)(720) 4K
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161907
+#EXTINF:-1 tvg-id="" tvg-name="ESP - EUROSPORT 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - EUROSPORT 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161908
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR FORMULA 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR FORMULA 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161910
+#EXTINF:-1 tvg-id="" tvg-name="ESP - LA LIGA TV BAR 1 [LIVE-EVENT]" tvg-logo="" group-title="ESPAÑA",ESP - LA LIGA TV BAR 1 [LIVE-EVENT]
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161916
+#EXTINF:-1 tvg-id="" tvg-name="ESP - EUROSPORT 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - EUROSPORT 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161919
+#EXTINF:-1 tvg-id="" tvg-name="ES DAZN 1 F(M)(720)" tvg-logo="" group-title="ESPAÑA",ES DAZN 1 F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161922
+#EXTINF:-1 tvg-id="" tvg-name="ES DAZN 2 F(M)(720)" tvg-logo="" group-title="ESPAÑA",ES DAZN 2 F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161923
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DAZN 4 F(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DAZN 4 F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161924
+#EXTINF:-1 tvg-id="" tvg-name="ES DAZN 3 (M)(720)" tvg-logo="" group-title="ESPAÑA",ES DAZN 3 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161925
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Teledeporte (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Teledeporte (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161951
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MADRID TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MADRID TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161952
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTARr GOLF F(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTARr GOLF F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161954
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar Deportes (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar Deportes (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161955
+#EXTINF:-1 tvg-id="M+.Liga.de.Campeones.es" tvg-name="ESP - Movistar Liga de Campeones (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar Liga de Campeones (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161959
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TELEMADRID (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TELEMADRID (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161988
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR LIGA CAMPEONES 2 [LIVE-EVENT]" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR LIGA CAMPEONES 2 [LIVE-EVENT]
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162011
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR LIGA CAMPEONES" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR LIGA CAMPEONES
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162012
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar LaLiga (L)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar LaLiga (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162017
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar LaLiga (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar LaLiga (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162018
+#EXTINF:-1 tvg-id="" tvg-name="ES:Movistar Liga de Campeones (M)(720)" tvg-logo="" group-title="ESPAÑA",ES:Movistar Liga de Campeones (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162019
+#EXTINF:-1 tvg-id="" tvg-name="ES:Movistar Fórmula 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ES:Movistar Fórmula 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162020
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar Liga de Campeones (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar Liga de Campeones (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162021
+#EXTINF:-1 tvg-id="" tvg-name="ES:Movistar Deportes (M)(720)" tvg-logo="" group-title="ESPAÑA",ES:Movistar Deportes (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162022
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar Deportes 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar Deportes 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162023
+#EXTINF:-1 tvg-id="" tvg-name="ESP - #Vamos (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/071331bfe2ef65c648c23a23720c1c7e.png" group-title="ESPAÑA",ESP - #Vamos (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8134
+#EXTINF:-1 tvg-id="" tvg-name="ESP - 24h (TV)(720)" tvg-logo="http://tvgolatino.com:8080/images/6be7cbfc3e262821b3c3cf041f24de5c.png" group-title="ESPAÑA",ESP - 24h (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8136
+#EXTINF:-1 tvg-id="" tvg-name="ESP - A3Series (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/aa72578fb81aa3510cb3ba860b8925cc.png" group-title="ESPAÑA",ESP - A3Series (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8138
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AMC (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/e2c26deb02e0c7fc77a8028e3955dec6.png" group-title="ESPAÑA",ESP - AMC (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8140
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Antena 3 Internacional (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/70d0c97078cc29a450de49c7a4e4d2f6.png" group-title="ESPAÑA",ESP - Antena 3 Internacional (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8143
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AXN White (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/9051a0a08d3c5d5390a485b47d3102d0.png" group-title="ESPAÑA",ESP - AXN White (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8146
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BeMad (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/8a45b4a43167bcbf78de7a1faeebe876.png" group-title="ESPAÑA",ESP - BeMad (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8151
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Bom Cine (TV)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Bom Cine (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8154
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Calle 13 (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/fa96ad727b37d8dac3f1dd504a781976.png" group-title="ESPAÑA",ESP - Calle 13 (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8156
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DARK (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/2350435c7d30336da90420b9b2931497.png" group-title="ESPAÑA",ESP - DARK (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8168
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Disney Channel (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/09062220ca78d6c2587628e68ec361ba.png" group-title="ESPAÑA",ESP - Disney Channel (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8171
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Energy (TV)(SD)" tvg-logo="http://tvgolatino.com:8080/images/40cb0e93363408e0087033cc724aa9d2.png" group-title="ESPAÑA",ESP - Energy (TV)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8179
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Eurosport 2 (TV)(720)" tvg-logo="http://23.153.216.121:25461/images/111256bc3d526aa689154822101f20a3.png" group-title="ESPAÑA",ESP - Eurosport 2 (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8181
+#EXTINF:-1 tvg-id="" tvg-name="ESP - GOL (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/7fd69a57aa39430953380549ec247b4a.png" group-title="ESPAÑA",ESP - GOL (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8187
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La 1 (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/a924160875308aca0b0c65016cc520ee.png" group-title="ESPAÑA",ESP - La 1 (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8192
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La 2 (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/90ecf40ad33b1bd3f632b06e297c8615.png" group-title="ESPAÑA",ESP - La 2 (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8193
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La Sexta (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/4ad96d32906d80a3359345be9f8a20d6.png" group-title="ESPAÑA",ESP - La Sexta (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8195
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Accion (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/5d58a602d028589e28a558f8980a08c1.png" group-title="ESPAÑA",ESP - M. Accion (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8196
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Cine Español (TV)(720)" tvg-logo="http://23.153.216.121:25461/images/bd8c0148c56ab8adf0425fb3ed9e9fb9.png" group-title="ESPAÑA",ESP - M. Cine Español (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8197
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Comedia (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/42b52e9629284dbf30c4f378512716f6.png" group-title="ESPAÑA",ESP - M. Comedia (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8198
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Deportes (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/a1c1e337292ad263f3031aab71beb7c9.png" group-title="ESPAÑA",ESP - M. Deportes (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8199
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Drama (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/7b7f24505f4e793b05df3d6c6e25ddbe.png" group-title="ESPAÑA",ESP - M. Drama (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8200
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Dreamworks (TV)(1080)" tvg-logo="" group-title="ESPAÑA",ESP - M. Dreamworks (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8201
+#EXTINF:-1 tvg-id="" tvg-name="ESP - M. Series (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/077bd8bad93170796c768290e12ad0b7.png" group-title="ESPAÑA",ESP - M. Series (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8203
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Mega (L)(720)" tvg-logo="http://23.153.216.121:25461/images/4ed0e0ecb998940e016def789ae1bdd0.png" group-title="ESPAÑA",ESP - Mega (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8204
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MEGA (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/d859fd3f0c05be226b0523af2c709455.png" group-title="ESPAÑA",ESP - MEGA (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8205
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Mundo Toros (TV)(720)" tvg-logo="http://23.153.216.121:25461/images/227318f510fb320fafbdac770f16dcb4.png" group-title="ESPAÑA",ESP - Mundo Toros (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8217
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Nat Geo Wild (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/5102ce3be98d74f57156e462a208ae35.png" group-title="ESPAÑA",ESP - Nat Geo Wild (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8218
+#EXTINF:-1 tvg-id="National.Geographic.es" tvg-name="ESP - National Geographic (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/3123d9e8a5ac317c848d30fdfe79022e.png" group-title="ESPAÑA",ESP - National Geographic (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8221
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Neox (TV)(SD)" tvg-logo="http://23.153.216.121:25461/images/4bd915ca6138751f28c472db3d6b3f5e.png" group-title="ESPAÑA",ESP - Neox (TV)(SD)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8223
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Nickelodeon (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/80422e9a138487b496a13e04533e2b32.png" group-title="ESPAÑA",ESP - Nickelodeon (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8226
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Odisea (TV)(720)" tvg-logo="http://tvgolatino.com:8080/images/c7e1a13ded82ddb8c09500522b443ffd.png" group-title="ESPAÑA",ESP - Odisea (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8229
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Paramount Channel (TV)(720)" tvg-logo="http://23.153.216.121:25461/images/1ee9fef6d5c6cc7c7917ea651f59673c.png" group-title="ESPAÑA",ESP - Paramount Channel (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8231
+#EXTINF:-1 tvg-id="" tvg-name="ESP - SOMOS (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/34ee1df0c9b3ce9f185e5a79391bcf1b.png" group-title="ESPAÑA",ESP - SOMOS (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8234
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TCM (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/0b40af06d362dd88373a2c0e2b81c265.png" group-title="ESPAÑA",ESP - TCM (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8239
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Telecinco (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/f20b260961505a415a3a1f11f8c06aad.png" group-title="ESPAÑA",ESP - Telecinco (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8241
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Telecinco (TV)(720)" tvg-logo="http://23.153.216.121:25461/images/f20b260961505a415a3a1f11f8c06aad.png" group-title="ESPAÑA",ESP - Telecinco (TV)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8242
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Teledeporte (TV)(1080)" tvg-logo="http://23.153.216.121:25461/images/dca55d4c00daa95a5856ecc9530fbc0d.png" group-title="ESPAÑA",ESP - Teledeporte (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8243
+#EXTINF:-1 tvg-id="" tvg-name="ESP - XTRM (TV)(1080)" tvg-logo="" group-title="ESPAÑA",ESP - XTRM (TV)(1080)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/8254
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR ACCION (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR ACCION (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161879
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DRAMA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DRAMA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161880
+#EXTINF:-1 tvg-id="" tvg-name="ESP - SERIES MANIA F(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - SERIES MANIA F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161881
+#EXTINF:-1 tvg-id="" tvg-name="ESP - COMEDIA. (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - COMEDIA. (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161882
+#EXTINF:-1 tvg-id="" tvg-name="ESP -  CINE ESPANOL (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP -  CINE ESPANOL (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161883
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AXN WHITE. (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - AXN WHITE. (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161884
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NICKELODEON  (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NICKELODEON  (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161885
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CALLE 13 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CALLE 13 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161886
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Fox (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Fox (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161887
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Fox Life (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Fox Life (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161888
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Neox (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Neox (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161889
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Energy (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Energy (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161890
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Cocina TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Cocina TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161891
+#EXTINF:-1 tvg-id="" tvg-name="ESP -  Dark2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP -  Dark2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161892
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Telecinco (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Telecinco (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161893
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Cuatro (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Cuatro (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161894
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Antena 3 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Antena 3 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161895
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - La 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161896
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - La 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161897
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TNT (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TNT (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161898
+#EXTINF:-1 tvg-id="" tvg-name="ESP -  VIAJAR (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP -  VIAJAR (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161899
+#EXTINF:-1 tvg-id="" tvg-name="ESP - #VAMOS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - #VAMOS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161900
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR SERIES (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR SERIES (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161901
+#EXTINF:-1 tvg-id="" tvg-name="ESP - I24 NEWS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - I24 NEWS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161902
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DISNEY CHANNEL (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DISNEY CHANNEL (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161903
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ACCION (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ACCION (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161904
+#EXTINF:-1 tvg-id="" tvg-name="ESP - IBERALIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - IBERALIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161905
+#EXTINF:-1 tvg-id="" tvg-name="ESP - HISTORIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - HISTORIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161906
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR ESTRENOS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR ESTRENOS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161909
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Odisea (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Odisea (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161911
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar LaLiga (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar LaLiga (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161912
+#EXTINF:-1 tvg-id="" tvg-name="ESP - COSMO. (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - COSMO. (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161913
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DRAMA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DRAMA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161914
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DEPORTES(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DEPORTES(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161915
+#EXTINF:-1 tvg-id="" tvg-name="ESP - HOLLYWOOD(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - HOLLYWOOD(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161917
+#EXTINF:-1 tvg-id="" tvg-name="ESP - FOX (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - FOX (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161918
+#EXTINF:-1 tvg-id="" tvg-name="ESP - COMEDY CENTRAL (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - COMEDY CENTRAL (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161920
+#EXTINF:-1 tvg-id="" tvg-name="ESP - #VAMOS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - #VAMOS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161921
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BLAZE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BLAZE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161926
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BABY TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BABY TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161927
+#EXTINF:-1 tvg-id="" tvg-name="ESP - #0 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - #0 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161928
+#EXTINF:-1 tvg-id="" tvg-name="ESP - 24 Horas (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - 24 Horas (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161929
+#EXTINF:-1 tvg-id="" tvg-name="ESP - A3 Series (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - A3 Series (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161930
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar LaLIGA (L)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar LaLIGA (L)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161931
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BLOOMBERG (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BLOOMBERG (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161932
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CANAL GOLF F(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CANAL GOLF F(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161933
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CANAL SUR (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CANAL SUR (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161934
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CRIME AND INVESTIGATION (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CRIME AND INVESTIGATION (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161935
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DISCOVERY CHANNEL(M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DISCOVERY CHANNEL(M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161936
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DMAX (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DMAX (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161937
+#EXTINF:-1 tvg-id="" tvg-name="ESP - FOX NEWS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - FOX NEWS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161938
+#EXTINF:-1 tvg-id="" tvg-name="ESP - GALICIA TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - GALICIA TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161939
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Movistar Deportes (i)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Movistar Deportes (i)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161940
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR CINEDOC&ROLL (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR CINEDOC&ROLL (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161941
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR DEPORTES 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR DEPORTES 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161942
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR COMEDIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR COMEDIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161943
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR SERIE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR SERIE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161944
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR SERIE MANIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR SERIE MANIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161945
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TAQUILLA 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TAQUILLA 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161946
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TAQUILLA 3 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TAQUILLA 3 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161947
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TOROS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TOROS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161948
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TRECE TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TRECE TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161949
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TVE 24H (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TVE 24H (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161950
+#EXTINF:-1 tvg-id="" tvg-name="ESP -  Dazn F1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP -  Dazn F1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161953
+#EXTINF:-1 tvg-id="" tvg-name="ESP - IBERALIA TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - IBERALIA TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161956
+#EXTINF:-1 tvg-id="" tvg-name="ESP - GOL TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - GOL TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161957
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Eurosport 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Eurosport 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161958
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MEZZO LIVE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MEZZO LIVE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161960
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Mega (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Mega (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161961
+#EXTINF:-1 tvg-id="" tvg-name="ESP - FOX (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - FOX (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161962
+#EXTINF:-1 tvg-id="" tvg-name="ESP - FDF (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - FDF (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161963
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DKISS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DKISS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161964
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Divinity (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Divinity (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161965
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DISNEY CHANEL (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DISNEY CHANEL (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161966
+#EXTINF:-1 tvg-id="" tvg-name="ESP - DISNEY (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - DISNEY (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161967
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Disney Jr (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Disney Jr (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161968
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Canal Casa (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Canal Casa (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161969
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Cosmo (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Cosmo (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161970
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Comedy Central (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Comedy Central (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161971
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CANAL COCINA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CANAL COCINA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161972
+#EXTINF:-1 tvg-id="" tvg-name="ESP - CLAN TVE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - CLAN TVE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161973
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Caza y Pesca (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Caza y Pesca (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161974
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BLAZE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BLAZE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161976
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Be Mad (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Be Mad (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161977
+#EXTINF:-1 tvg-id="" tvg-name="ESP - BARCA TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - BARCA TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161978
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AXN WHITE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - AXN WHITE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161979
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AXN (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - AXN (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161980
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ARAGON TV (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ARAGON TV (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161981
+#EXTINF:-1 tvg-id="" tvg-name="ESP - AMC (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - AMC (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161982
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Nova (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Nova (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161983
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Boing (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Boing (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161984
+#EXTINF:-1 tvg-id="" tvg-name="ESP - HOLLYWOOD (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - HOLLYWOOD (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161985
+#EXTINF:-1 tvg-id="" tvg-name="ESP - VIAJAR (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - VIAJAR (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161986
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TNT (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TNT (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161987
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TCM (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TCM (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161989
+#EXTINF:-1 tvg-id="" tvg-name="ESP - SYFY (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - SYFY (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161990
+#EXTINF:-1 tvg-id="" tvg-name="ESP - SUNDANCE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - SUNDANCE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161991
+#EXTINF:-1 tvg-id="" tvg-name="ESP - PARAMOUNT NETWORK (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - PARAMOUNT NETWORK (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161992
+#EXTINF:-1 tvg-id="" tvg-name="ESP - PANDA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - PANDA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161993
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ODESEA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ODESEA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161994
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NICKELODEON (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NICKELODEON (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161995
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NICK JUNIOR (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NICK JUNIOR (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161996
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NAT GEO WILD (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NAT GEO WILD (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161997
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NAT GEO (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NAT GEO (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161998
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MTV ESPAÑA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MTV ESPAÑA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/161999
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MoviStar ESTRENOS (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MoviStar ESTRENOS (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162000
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR CINE N (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR CINE N (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162001
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR Disney (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR Disney (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162002
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR ACCION (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR ACCION (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162003
+#EXTINF:-1 tvg-id="" tvg-name="ESP - La Sexta (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - La Sexta (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162004
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Cuatro (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Cuatro (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162005
+#EXTINF:-1 tvg-id="" tvg-name="ESP - Antena 3 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - Antena 3 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162006
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TVE LA 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TVE LA 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162007
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TVE LA 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TVE LA 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162008
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR SERIES MANIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR SERIES MANIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162009
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MOVISTAR COMEDIA (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MOVISTAR COMEDIA (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162010
+#EXTINF:-1 tvg-id="" tvg-name="ESP - MEZZO LIVE (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - MEZZO LIVE (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162013
+#EXTINF:-1 tvg-id="" tvg-name="ESP - NATIONAL GEO WILD (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - NATIONAL GEO WILD (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162014
+#EXTINF:-1 tvg-id="" tvg-name="ESP - SYFY (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - SYFY (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162015
+#EXTINF:-1 tvg-id="" tvg-name="ESP - TCM (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - TCM (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162016
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ETB 1 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ETB 1 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162024
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ETB 2 (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ETB 2 (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162025
+#EXTINF:-1 tvg-id="" tvg-name="ESP - ETB Basque (M)(720)" tvg-logo="" group-title="ESPAÑA",ESP - ETB Basque (M)(720)
+http://tv.diablotv.net:8080/adolfoh01/86kdu2Qzgd/162026
